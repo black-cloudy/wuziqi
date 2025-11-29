@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Gomoku",
+  "description": "A classic Gomoku (Five-in-a-Row) game playing against Gemini AI.",
+  "requestFramePermissions": []
+}
